@@ -1,12 +1,19 @@
 # Pomodoro Focus App
 
-A Pomodoro focus timer with a built-in Focus Break Snake game, built with Python and Pygame.
+Focus Break Snake game and daily session stats, built with Python and Pygame. This repo currently contains the break game and stats code from the Pomodoro Focus App project.
 
-## Features
-- Focus sessions with daily stats saved to stats.json
-- 3-minute break Snake game as a reward after a focus session
-- Score, high score, levels, lives, fruits, and bombs in the Deluxe game
-- Pause with P, move with arrow keys
+## What is in this repo
+- `main.py`: Focus Break Snake Deluxe, with score, high score, levels, lives, fruits, and bombs
+- `break_game.py`: simple Focus Break Snake version
+- `stats.py`: daily session stats saved to `stats.json`
+
+## How to run
+```bash
+pip install pygame
+python main.py
+```
+
+Move with the arrow keys. Pause with P.
 
 ## Tools
 Python, Pygame, JSON
